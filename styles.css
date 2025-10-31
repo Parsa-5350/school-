@@ -1,0 +1,398 @@
+/* تنظیمات پایه */
+body {
+  margin: 0;
+  font-family: 'Vazir', sans-serif;
+  line-height: 1.8;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* هدر */
+.main-header {
+  background-color: #0077b6;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  animation: fadeInDown 1s ease;
+}
+
+.login-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-teacher,
+.btn-student {
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-teacher {
+  background-color: #4caf50;
+  color: #fff;
+}
+
+.btn-teacher:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.btn-student {
+  background-color: #ff9800;
+  color: #fff;
+}
+
+.btn-student:hover {
+  background-color: #fb8c00;
+  transform: scale(1.05);
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+.main-nav a:hover {
+  background-color: #00b4d8;
+  transform: scale(1.05);
+}
+
+/* معرفی مدرسه */
+.intro {
+  background: #e0f7fa;
+  text-align: center;
+  padding: 60px 20px;
+  animation: fadeIn 1.5s ease;
+}
+
+.intro h1 {
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+/* اخبار و مقالات */
+.news-articles {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.news-articles h2 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 30px;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.news-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.news-card h3 {
+  margin-top: 10px;
+  color: #023e8a;
+}
+
+.news-card p {
+  margin-bottom: 10px;
+}
+
+.news-card .news-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* دکمه‌ها */
+.btn {
+  display: inline-block;
+  background-color: #0077b6;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #00b4d8;
+  transform: scale(1.05);
+}
+
+/* فوتر */
+.main-footer {
+  background: #009688;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+/* واکنش‌گرایی */
+@media (max-width: 768px) {
+  .main-nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .header-left {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .login-buttons {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+/* انیمیشن‌ها */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes fadeInDown {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+/* ✅ تغییر برای ثابت کردن هدر */
+.fixed-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+/* فاصله برای بخش زیر هدر ثابت */
+.news-form-section {
+  padding: 120px 20px 60px;
+  max-width: 800px;
+  margin: auto;
+  animation: fadeIn 1.5s ease;
+}
+
+.news-form-section h2 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 30px;
+}
+
+/* فرم */
+.news-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #e0f7fa;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  border: 2px solid #0077b6;
+}
+
+.form-group:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #023e8a;
+}
+
+.news-form input[type="text"],
+.news-form input[type="file"],
+.news-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Vazir', sans-serif;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.news-form input:focus,
+.news-form textarea:focus {
+  border-color: #0077b6;
+  outline: none;
+}
+
+/* textarea مخصوص متن مقاله */
+.news-form textarea {
+  min-height: 200px;
+  resize: vertical;
+}
+
+/* دکمه ارسال */
+.btn-submit {
+  background-color: #0077b6;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: center;
+}
+
+.btn-submit:hover {
+  background-color: #00b4d8;
+  transform: scale(1.05);
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin-top: 4px;
+  animation: fadeIn 0.5s ease;
+}
+
+/* فاصله زیر هدر ثابت */
+.news-form-section {
+  padding: 120px 20px 60px;
+  max-width: 800px;
+  margin: auto;
+  animation: fadeIn 1.5s ease;
+}
+
+.news-form-section h2 {
+  text-align: center;
+  color: #0077b6;
+  margin-bottom: 30px;
+}
+
+/* فرم */
+.news-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: #e0f7fa;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+  border: 2px solid #0077b6;
+}
+
+.form-group:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #023e8a;
+}
+
+.news-form input[type="text"],
+.news-form input[type="file"],
+.news-form textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: 'Vazir', sans-serif;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.news-form input:focus,
+.news-form textarea:focus {
+  border-color: #0077b6;
+  outline: none;
+}
+
+/* textarea مخصوص توضیحات */
+.news-form textarea {
+  min-height: 180px;
+  resize: vertical;
+}
+
+/* دکمه ارسال */
+.btn-submit {
+  background-color: #0077b6;
+  color: #fff;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: center;
+}
+
+.btn-submit:hover {
+  background-color: #00b4d8;
+  transform: scale(1.05);
+}
+
+/* پیام خطا */
+.error-message {
+  color: #d32f2f;
+  font-size: 0.9rem;
+  margin-top: 4px;
+  animation: fadeIn 0.5s ease;
+}

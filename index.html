@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+  <!-- اخبار و مقالات -->
+  <section class="news-articles">
+    <h2>اخبار و مقالات</h2>
+    <div class="articles-grid">
+      <article class="news-card">
+        <img src="{% static 'images/news1.jpg' %}" alt="خبر اول" class="news-image">
+        <h3>عنوان خبر اول</h3>
+        <p>خلاصه‌ای از خبر یا مقاله...</p>
+        <a href="{% static '#' %}" class="btn">ادامه مطلب</a>
+      </article>
+      <article class="news-card">
+        <img src="{% static 'images/news2.jpg' %}" alt="خبر دوم" class="news-image">
+        <h3>عنوان خبر دوم</h3>
+        <p>خلاصه‌ای از خبر یا مقاله...</p>
+        <a href="{% static '#' %}" class="btn">ادامه مطلب</a>
+      </article>
+      <article class="news-card">
+        <img src="{% static 'images/news3.jpg' %}" alt="خبر سوم" class="news-image">
+        <h3>عنوان خبر سوم</h3>
+        <p>خلاصه‌ای از خبر یا مقاله...</p>
+        <a href="{% static '#' %}" class="btn">ادامه مطلب</a>
+      </article>
+    </div>
+  </section>
+
+{% endblock %}

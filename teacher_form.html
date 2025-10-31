@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+  <!-- فرم ارسال فایل آموزشی -->
+  <section class="news-form-section">
+    <h2>ارسال فایل آموزشی و نمونه سوال</h2>
+    <form method="post" enctype="multipart/form-data" class="news-form">
+      {% csrf_token %}
+
+      <div class="form-group">
+        <label for="id_title">موضوع (اجباری)</label>
+        {{ form.title }}
+        {% if form.title.errors %}
+          <div class="error-message">{{ form.title.errors.0 }}</div>
+        {% endif %}
+      </div>
+
+      <div class="form-group">
+        <label for="id_pdf_file">فایل pdf (اختیاری)</label>
+        {{ form.pdf_file }}
+        {% if form.pdf_file.errors %}
+          <div class="error-message">{{ form.pdf_file.errors.0 }}</div>
+        {% endif %}
+      </div>
+
+      <div class="form-group">
+        <label for="id_video">ویدیو (اختیاری)</label>
+        {{ form.video }}
+        {% if form.video.errors %}
+          <div class="error-message">{{ form.video.errors.0 }}</div>
+        {% endif %}
+      </div>
+
+      <div class="form-group">
+        <label for="id_text">توضیحات (اختیاری)</label>
+        {{ form.text }}
+        {% if form.text.errors %}
+          <div class="error-message">{{ form.text.errors.0 }}</div>
+        {% endif %}
+      </div>
+
+      <button type="submit" class="btn-submit"> ارسال فایل</button>
+    </form>
+  </section>  
+
+{% endblock %}
